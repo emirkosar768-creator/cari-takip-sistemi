@@ -1,0 +1,6 @@
+{
+  "name": "Cari Hesap ve Borç Takip Sistemi",
+  "description": "Gelir-gider takibi, bireysel borçlar, elden alınan paralar, fatura yükleme ve PDF raporlama özelliklerine sahip gelişmiş cari hesap programı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
